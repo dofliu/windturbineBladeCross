@@ -1,0 +1,410 @@
+{
+ "seed": 2026,
+ "cluster": {
+  "D_T": 0.93,
+  "D_LO": 0.85,
+  "ORB_MIN": 25,
+  "PH_T": 8,
+  "TH_T": 0.9,
+  "MAD_T": 12.0,
+  "PHOTO_PH": 4,
+  "PHOTO_CORR": 0.95,
+  "STRONG_PH": 2,
+  "STRONG_CORR": 0.6,
+  "images": 8609,
+  "groups": 4112,
+  "merges": {
+   "visual": 1682,
+   "dino": 1611,
+   "orb": 1157,
+   "dino_mid_candidates": 134242,
+   "provenance": 47
+  },
+  "images_in_multi_groups": 5749,
+  "largest_groups": [
+   385,
+   334,
+   73,
+   63,
+   59
+  ],
+  "cross_dataset_groups": 0,
+  "size_hist": [
+   [
+    1,
+    2860
+   ],
+   [
+    2,
+    568
+   ],
+   [
+    3,
+    241
+   ],
+   [
+    4,
+    137
+   ],
+   [
+    5,
+    111
+   ],
+   [
+    6,
+    69
+   ],
+   [
+    7,
+    35
+   ],
+   [
+    8,
+    26
+   ],
+   [
+    9,
+    12
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    11,
+    13
+   ],
+   [
+    12,
+    3
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    14,
+    2
+   ],
+   [
+    15,
+    2
+   ],
+   [
+    16,
+    1
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    19,
+    3
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    23,
+    3
+   ],
+   [
+    24,
+    1
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    34,
+    1
+   ],
+   [
+    38,
+    1
+   ],
+   [
+    43,
+    1
+   ],
+   [
+    44,
+    1
+   ],
+   [
+    46,
+    1
+   ],
+   [
+    47,
+    1
+   ],
+   [
+    58,
+    1
+   ],
+   [
+    59,
+    1
+   ],
+   [
+    63,
+    1
+   ],
+   [
+    73,
+    1
+   ],
+   [
+    334,
+    1
+   ],
+   [
+    385,
+    1
+   ]
+  ]
+ },
+ "n_exported": 8531,
+ "exact_duplicate_boxes_removed": 1604,
+ "dropped_synthetic_from_eval": 78,
+ "per_split": {
+  "ALL|test": {
+   "crack": 201,
+   "coating_damage": 576,
+   "lightning_damage": 25,
+   "erosion": 720,
+   "contamination": 132,
+   "localized_damage": 189
+  },
+  "ALL|train": {
+   "erosion": 3349,
+   "lightning_damage": 308,
+   "coating_damage": 2682,
+   "crack": 936,
+   "contamination": 609,
+   "localized_damage": 878
+  },
+  "ALL|val": {
+   "crack": 200,
+   "coating_damage": 577,
+   "erosion": 704,
+   "lightning_damage": 25,
+   "contamination": 123,
+   "localized_damage": 187
+  },
+  "SRC:WTBD:corrosion|test": {
+   "boxes": 39
+  },
+  "SRC:WTBD:corrosion|train": {
+   "boxes": 180
+  },
+  "SRC:WTBD:corrosion|val": {
+   "boxes": 38
+  },
+  "SRC:WTBD:crack|test": {
+   "boxes": 24
+  },
+  "SRC:WTBD:crack|train": {
+   "boxes": 143
+  },
+  "SRC:WTBD:crack|val": {
+   "boxes": 57
+  },
+  "SRC:WTBD:craze|test": {
+   "boxes": 24
+  },
+  "SRC:WTBD:craze|train": {
+   "boxes": 214
+  },
+  "SRC:WTBD:craze|val": {
+   "boxes": 19
+  },
+  "SRC:WTBD:hide_craze|test": {
+   "boxes": 75
+  },
+  "SRC:WTBD:hide_craze|train": {
+   "boxes": 217
+  },
+  "SRC:WTBD:hide_craze|val": {
+   "boxes": 50
+  },
+  "SRC:WTBD:surface_injure|test": {
+   "boxes": 62
+  },
+  "SRC:WTBD:surface_injure|train": {
+   "boxes": 286
+  },
+  "SRC:WTBD:surface_injure|val": {
+   "boxes": 64
+  },
+  "SRC:WTBD:thunderstrike|test": {
+   "boxes": 14
+  },
+  "SRC:WTBD:thunderstrike|train": {
+   "boxes": 64
+  },
+  "SRC:WTBD:thunderstrike|val": {
+   "boxes": 14
+  },
+  "SRC:WTBs2025:coating detachment|test": {
+   "boxes": 279
+  },
+  "SRC:WTBs2025:coating detachment|train": {
+   "boxes": 1347
+  },
+  "SRC:WTBs2025:coating detachment|val": {
+   "boxes": 276
+  },
+  "SRC:WTBs2025:erosion|test": {
+   "boxes": 681
+  },
+  "SRC:WTBs2025:erosion|train": {
+   "boxes": 3169
+  },
+  "SRC:WTBs2025:erosion|val": {
+   "boxes": 666
+  },
+  "SRC:WTBs2025:lightning strikes|test": {
+   "boxes": 11
+  },
+  "SRC:WTBs2025:lightning strikes|train": {
+   "boxes": 244
+  },
+  "SRC:WTBs2025:lightning strikes|val": {
+   "boxes": 11
+  },
+  "SRC:WTBs2025:localized damage|test": {
+   "boxes": 189
+  },
+  "SRC:WTBs2025:localized damage|train": {
+   "boxes": 878
+  },
+  "SRC:WTBs2025:localized damage|val": {
+   "boxes": 187
+  },
+  "SRC:WTBs2025:oil leakage|test": {
+   "boxes": 96
+  },
+  "SRC:WTBs2025:oil leakage|train": {
+   "boxes": 411
+  },
+  "SRC:WTBs2025:oil leakage|val": {
+   "boxes": 63
+  },
+  "SRC:WTBs2025:paint cracks|test": {
+   "boxes": 78
+  },
+  "SRC:WTBs2025:paint cracks|train": {
+   "boxes": 362
+  },
+  "SRC:WTBs2025:paint cracks|val": {
+   "boxes": 74
+  },
+  "SRC:WTBs2025:pinholes|test": {
+   "boxes": 134
+  },
+  "SRC:WTBs2025:pinholes|train": {
+   "boxes": 575
+  },
+  "SRC:WTBs2025:pinholes|val": {
+   "boxes": 180
+  },
+  "SRC:WTBs2025:protective film damage|test": {
+   "boxes": 101
+  },
+  "SRC:WTBs2025:protective film damage|train": {
+   "boxes": 474
+  },
+  "SRC:WTBs2025:protective film damage|val": {
+   "boxes": 57
+  },
+  "SRC:WTBs2025:surface stains|test": {
+   "boxes": 36
+  },
+  "SRC:WTBs2025:surface stains|train": {
+   "boxes": 198
+  },
+  "SRC:WTBs2025:surface stains|val": {
+   "boxes": 60
+  },
+  "WTBD|test": {
+   "images": 163,
+   "crack": 123,
+   "coating_damage": 62,
+   "lightning_damage": 14,
+   "erosion": 39
+  },
+  "WTBD|train": {
+   "images": 756,
+   "erosion": 180,
+   "lightning_damage": 64,
+   "coating_damage": 286,
+   "crack": 574
+  },
+  "WTBD|val": {
+   "images": 146,
+   "crack": 126,
+   "coating_damage": 64,
+   "erosion": 38,
+   "lightning_damage": 14
+  },
+  "WTBs2025|test": {
+   "images": 1097,
+   "contamination": 132,
+   "crack": 78,
+   "localized_damage": 189,
+   "lightning_damage": 11,
+   "erosion": 681,
+   "coating_damage": 514
+  },
+  "WTBs2025|train": {
+   "images": 5281,
+   "contamination": 609,
+   "crack": 362,
+   "localized_damage": 878,
+   "lightning_damage": 244,
+   "erosion": 3169,
+   "coating_damage": 2396
+  },
+  "WTBs2025|val": {
+   "images": 1088,
+   "contamination": 123,
+   "crack": 74,
+   "localized_damage": 187,
+   "lightning_damage": 11,
+   "erosion": 666,
+   "coating_damage": 513
+  }
+ },
+ "wtbd_official_split": {
+  "groups_spanning_subsets": 107,
+  "images_in_those_groups": 491,
+  "official_test_images_with_near_duplicate_in_official_train": 91
+ },
+ "issues": [
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.65aee24b1ac95334c1f9f2947f1ea297",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.732c4b314bae72fdfa9b73b3954f70e6",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.7d1c447e15c5aed359090a88de931d96",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.825c9308126882d5398a4923618ee073",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.a260a29ffe29be7f028b8b069059bd22",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.ae07130ffa9a86bc3253c42bd825b039",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.b5e90cef55576991c040205367bc074b",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.ce17a9db83b8f2fd3f7c7ab1042bb63d",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.d6c71e7ef6350efd331e9026dd60a66d",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.f0450b0d678e9dedc0e7a61ea3600fe3",
+  "WTBs2025 class paint cracks inside folder oil leakage: B-16_32_jpg.rf.f3fff62417799fe4a85355703f09f877",
+  "WTBs2025 class oil leakage inside folder protective film damage: 0_b57940f4",
+  "WTBs2025 class oil leakage inside folder protective film damage: 0_b57940f4",
+  "WTBs2025 class oil leakage inside folder protective film damage: 0_b57940f4",
+  "WTBs2025 class oil leakage inside folder protective film damage: 1_9ab7820b",
+  "WTBs2025 class oil leakage inside folder protective film damage: 5_adcde8a2",
+  "WTBs2025 class oil leakage inside folder protective film damage: 5_adcde8a2",
+  "WTBs2025 class oil leakage inside folder protective film damage: 5_adcde8a2",
+  "WTBs2025 class oil leakage inside folder protective film damage: 5_adcde8a2",
+  "WTBs2025 class oil leakage inside folder protective film damage: 5_adcde8a2"
+ ]
+}

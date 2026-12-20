@@ -1,0 +1,9 @@
+{
+  "0": "crack",
+  "1": "erosion",
+  "2": "coating_damage",
+  "3": "lightning_damage",
+  "4": "localized_damage",
+  "5": "contamination",
+  "mapping_notes": "WTBD craze/hide_craze/crack->crack; corrosion/surface_injure->erosion/coating per split_summary; WTBs2025 paint cracks->crack, oil leakage/surface stains->contamination, coating detachment/protective film damage/pinholes->coating_damage. See split_summary.json SRC entries for exact counts."
+}
