@@ -1,0 +1,10 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: crack
+  1: erosion
+  2: coating_damage
+  3: lightning_damage
+  4: localized_damage
+  5: contamination
